@@ -1,3 +1,4 @@
+package com.vivendra.bms;
 public class Seat {
     private final String seatNumber;
     private boolean booked;

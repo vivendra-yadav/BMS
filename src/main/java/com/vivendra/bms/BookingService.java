@@ -1,3 +1,4 @@
+package com.vivendra.bms;
 public class BookingService {
 
     // Synchronized method to prevent two threads from booking the same seat
